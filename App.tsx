@@ -18,6 +18,8 @@ import PaymentStatus from './pages/PaymentStatus';
 import TermsConditions from './pages/TermsConditions';
 import RefundPolicy from './pages/RefundPolicy';
 import PrivacyPolicy from './pages/PrivacyPolicy';
+import LocationLanding from './pages/LocationLanding';
+import GbpToolkit from './pages/GbpToolkit';
 import NotFound from './pages/NotFound';
 import ScrollToTop from './components/ScrollToTop';
 
@@ -32,6 +34,17 @@ const App: React.FC = () => {
           <Route path="/services" element={<Services />} />
           <Route path="/services/:id" element={<ServiceDetail />} />
           <Route path="/careers" element={<Careers />} />
+          {/* Location-Specific SEO Landing Pages */}
+          <Route path="/construction-company-in-raipur" element={<LocationLanding forcedSlug="raipur" />} />
+          <Route path="/interior-designers-in-bhilai" element={<LocationLanding forcedSlug="bhilai" />} />
+          <Route path="/architects-in-durg" element={<LocationLanding forcedSlug="durg" />} />
+          <Route path="/builders-in-rajnandgaon" element={<LocationLanding forcedSlug="rajnandgaon" />} />
+          <Route path="/construction-in-mahasamund" element={<LocationLanding forcedSlug="mahasamund" />} />
+          <Route path="/location/:slug" element={<LocationLanding />} />
+
+          {/* Internal GBP Local SEO Toolkit */}
+          <Route path="/gbp-toolkit" element={<GbpToolkit />} />
+
           {/* <Route path="/contact" element={<Contact />} /> */}
           <Route path="/estimator" element={<Estimator />} />
           <Route path="/architectural-planner" element={<ArchitecturalPlanner />} />

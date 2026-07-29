@@ -242,14 +242,14 @@ const Estimator: React.FC = () => {
         const valuation_type = inputs.valuation_type as 'property' | 'bank' | 'technical';
         newCosts.valuation = { min: 0, max: 0 };
         if (valuation_type === 'property') {
-            newCosts.valuation.min = valuation.property_valuation.min;
-            newCosts.valuation.max = valuation.property_valuation.max;
+            newCosts.valuation.min = RATES.valuation.property_valuation.min;
+            newCosts.valuation.max = RATES.valuation.property_valuation.max;
         } else if (valuation_type === 'bank') {
-            newCosts.valuation.min = valuation.bank_valuation.min;
-            newCosts.valuation.max = valuation.bank_valuation.max;
+            newCosts.valuation.min = RATES.valuation.bank_valuation.min;
+            newCosts.valuation.max = RATES.valuation.bank_valuation.max;
         } else if (valuation_type === 'technical' && valuation_area > 0) {
-            newCosts.valuation.min = valuation_area * valuation.technical_valuation_per_sqft.min;
-            newCosts.valuation.max = valuation_area * valuation.technical_valuation_per_sqft.max;
+            newCosts.valuation.min = valuation_area * RATES.valuation.technical_valuation_per_sqft.min;
+            newCosts.valuation.max = valuation_area * RATES.valuation.technical_valuation_per_sqft.max;
         }
 
         newCosts.total = Object.values(newCosts).reduce((acc, cost) => {

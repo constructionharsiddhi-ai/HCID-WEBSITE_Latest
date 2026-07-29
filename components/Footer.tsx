@@ -65,23 +65,25 @@ const Footer: React.FC = () => {
           {/* Quick Links */}
           <div>
             <h3 className="text-brand-gold font-semibold tracking-wider uppercase">Quick Links</h3>
-            <ul className="mt-4 space-y-2">
+            <ul className="mt-4 space-y-2 text-xs">
               <li><Link to="/about" className="hover:text-white transition-colors">About Us</Link></li>
               <li><Link to="/services" className="hover:text-white transition-colors">Services</Link></li>
-              <li><Link to="/payment" className="hover:text-white transition-colors">Pay Online</Link></li>
               <li><Link to="/estimator" className="hover:text-white transition-colors">Cost Estimator</Link></li>
-              <li><Link to="/estimator" className="hover:text-white transition-colors">Valuation Services</Link></li>
-              {/* <li><Link to="/contact" className="hover:text-white transition-colors">Contact</Link></li> */}
+              <li><Link to="/architectural-planner" className="hover:text-white transition-colors">House Plan Designer</Link></li>
+              <li><Link to="/payment" className="hover:text-white transition-colors">Pay Online</Link></li>
+              <li><Link to="/gbp-toolkit" className="text-brand-gold font-bold hover:underline">GBP SEO Studio 🛠️</Link></li>
             </ul>
           </div>
 
-          {/* Legal Links (New Column) */}
+          {/* Local Service Areas (New Column) */}
           <div>
-            <h3 className="text-brand-gold font-semibold tracking-wider uppercase">Legal</h3>
-            <ul className="mt-4 space-y-2">
-              <li><Link to="/terms" className="hover:text-white transition-colors">Terms & Conditions</Link></li>
-              <li><Link to="/refund-policy" className="hover:text-white transition-colors">Refund Policy</Link></li>
-              <li><Link to="/privacy-policy" className="hover:text-white transition-colors">Privacy Policy</Link></li>
+            <h3 className="text-brand-gold font-semibold tracking-wider uppercase">Service Areas</h3>
+            <ul className="mt-4 space-y-2 text-xs">
+              <li><Link to="/construction-company-in-raipur" className="hover:text-white transition-colors">Raipur (VIP Road & Shankar Nagar)</Link></li>
+              <li><Link to="/interior-designers-in-bhilai" className="hover:text-white transition-colors">Bhilai (Smriti Nagar & Civic Center)</Link></li>
+              <li><Link to="/architects-in-durg" className="hover:text-white transition-colors">Durg (Station Road & Padmanabhpur)</Link></li>
+              <li><Link to="/builders-in-rajnandgaon" className="hover:text-white transition-colors">Rajnandgaon (Gaurav Path)</Link></li>
+              <li><Link to="/construction-in-mahasamund" className="hover:text-white transition-colors">Mahasamund District</Link></li>
             </ul>
           </div>
 

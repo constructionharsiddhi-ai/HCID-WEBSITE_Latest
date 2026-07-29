@@ -1,5 +1,6 @@
 {
-  "name": "Copy of Harsiddhi Construction and Interior",
-  "description": "A professional website for Harsiddhi Construction and Interior, a company specializing in construction and interior consultancy. The site showcases their services, projects, and company information.",
-  "requestFramePermissions": []
+  "name": "Harsiddhi Construction & Interiors - Builders & Design Studio",
+  "description": "Top-rated construction company & interior design studio serving Bhilai, Raipur, Durg, Rajnandgaon, and Mahasamund. Turnkey civil construction, Vastu 3D elevations, and modern interiors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
